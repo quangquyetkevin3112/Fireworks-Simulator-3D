@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 966f711932ce3aa37db53e976f1b871a, type: 3}
+  m_Name: Materials
+  m_EditorClassIdentifier:
+  materials:
+  - Name: Standard
+    Material: {fileID: 2100000, guid: fb52d04986c5a52498a09b7930c2da68, type: 2}
+    Properties:
+      FloatProperties: []
+    Effect: 0
+  - Name: Standard
+    Material: {fileID: 2100000, guid: 2adc0acfdbdf7dc409139c035d945e84, type: 2}
+    Properties:
+      FloatProperties: []
+    Effect: 1
+  - Name: Standard
+    Material: {fileID: 2100000, guid: 6ed0382c1784047449248566ede781e8, type: 2}
+    Properties:
+      FloatProperties: []
+    Effect: 2
+  - Name: Standard
+    Material: {fileID: 2100000, guid: 88e010e198386a9438ce04f4fef7d03d, type: 2}
+    Properties:
+      FloatProperties: []
+    Effect: 3
+  - Name: Standard
+    Material: {fileID: 2100000, guid: 604c64a17a11af14a88fb06097cc9415, type: 2}
+    Properties:
+      FloatProperties: []
+    Effect: 4
+  - Name: Grayscale
+    Material: {fileID: 2100000, guid: c2284bb9d84e59d4e83238c39e5df69b, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Amount
+        Value: 1
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 0
+  - Name: Grayscale
+    Material: {fileID: 2100000, guid: 1ad1d8e511295ef43ae44659be10c104, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Amount
+        Value: 1
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 1
+  - Name: Grayscale
+    Material: {fileID: 2100000, guid: 954a4c78e1e188744aebbcac81490244, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Amount
+        Value: 1
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 2
+  - Name: Grayscale
+    Material: {fileID: 2100000, guid: aec25cb384c1ea34d85ceb61a6b9b368, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Amount
+        Value: 1
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 3
+  - Name: Grayscale
+    Material: {fileID: 2100000, guid: 2ed805f21f574a3499a15807ef11ba40, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Amount
+        Value: 1
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 4
+  - Name: Hue Saturation Brightness
+    Material: {fileID: 2100000, guid: 7ac4f8da5e6269142a176c0231b1496a, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Hue
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+      - Name: Saturation
+        Value: 1
+        PropertyMap: 1
+        Min: 0
+        Max: 0
+      - Name: Brightness
+        Value: 1
+        PropertyMap: 2
+        Min: 0
+        Max: 0
+    Effect: 0
+  - Name: Hue Saturation Brightness
+    Material: {fileID: 2100000, guid: 9559055112b1ba94fade27b2e0a22fa5, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Hue
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+      - Name: Saturation
+        Value: 1
+        PropertyMap: 1
+        Min: 0
+        Max: 0
+      - Name: Brightness
+        Value: 1
+        PropertyMap: 2
+        Min: 0
+        Max: 0
+    Effect: 1
+  - Name: Hue Saturation Brightness
+    Material: {fileID: 2100000, guid: b3af366a0d0107b4b868b1abfa6f935c, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Hue
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+      - Name: Saturation
+        Value: 1
+        PropertyMap: 1
+        Min: 0
+        Max: 0
+      - Name: Brightness
+        Value: 1
+        PropertyMap: 2
+        Min: 0
+        Max: 0
+    Effect: 2
+  - Name: Hue Saturation Brightness
+    Material: {fileID: 2100000, guid: e69dbf74e46a2a9418fbabf8d63cf9d6, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Hue
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+      - Name: Saturation
+        Value: 1
+        PropertyMap: 1
+        Min: 0
+        Max: 0
+      - Name: Brightness
+        Value: 1
+        PropertyMap: 2
+        Min: 0
+        Max: 0
+    Effect: 3
+  - Name: Hue Saturation Brightness
+    Material: {fileID: 2100000, guid: fc70fddf918becb4698d9638f3d1d5b6, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Hue
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+      - Name: Saturation
+        Value: 1
+        PropertyMap: 1
+        Min: 0
+        Max: 0
+      - Name: Brightness
+        Value: 1
+        PropertyMap: 2
+        Min: 0
+        Max: 0
+    Effect: 4
+  - Name: Color Overlay
+    Material: {fileID: 2100000, guid: 80772b4545faafb438d1ce04a0f97edc, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Opacity
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 0
+  - Name: Color Overlay
+    Material: {fileID: 2100000, guid: 25d125a47ab5f39458ee8f65713ca4a1, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Opacity
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 1
+  - Name: Color Overlay
+    Material: {fileID: 2100000, guid: d947d9516bbdee2479b887c1a30185be, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Opacity
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 2
+  - Name: Color Overlay
+    Material: {fileID: 2100000, guid: 464e75a24f3e1a94495f3948207c0e33, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Opacity
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 3
+  - Name: Color Overlay
+    Material: {fileID: 2100000, guid: a667f0ee85042104992cef59cccb3414, type: 2}
+    Properties:
+      FloatProperties:
+      - Name: Opacity
+        Value: 0
+        PropertyMap: 0
+        Min: 0
+        Max: 1
+    Effect: 4

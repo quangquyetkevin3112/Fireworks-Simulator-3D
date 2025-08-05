@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1890f9258cc7057568b10f1d33cc233b, type: 3}
+  m_Name: WeaponRange
+  m_EditorClassIdentifier:
+  poolsName: []
+  pools:
+  - poolName: GeneratedPool
+    templates:
+    - {fileID: 4876966457695913, guid: d0af797ac73ce674abd93cfe8120b2c4, type: 2}
+    - {fileID: 4815903562914999, guid: 3d10998d829fc714bacd1823b16a56ea, type: 2}
+    - {fileID: 4552904616323107, guid: efca577047b6dcf409de5031ac5c5afe, type: 2}
+    - {fileID: 4730775959552387, guid: 854d919a64cfa2d43acea7bf0240c4a7, type: 2}
+    - {fileID: 4869517537741750, guid: 229c15d3a40ae3f42abade47c58bcce2, type: 2}
+    - {fileID: 4069275104216165, guid: 15b39828484d4f64da399261ba1e5b02, type: 2}
+    - {fileID: 4629304756318719, guid: aa0e03b02ca84e0449aee43d373c3d39, type: 2}
+    - {fileID: 4208248640014598, guid: fe9ba6702c394284b81791fc5ba0dca8, type: 2}
+    - {fileID: 4860616379217086, guid: 7e75baa4695572a4d861736d18d9a5f7, type: 2}
+    - {fileID: 4751883680809801, guid: 405f882ef0d72a64f9c716b416c390fe, type: 2}
+    - {fileID: 4946262997631845, guid: 03abf392c1e9747479bee46c2e735fb6, type: 2}
+    - {fileID: 4387450750238622, guid: 5d1c5ad601c0022458c2852fae7f58e9, type: 2}
+    - {fileID: 4065070225645489, guid: 754481e8cda0dc54f92e20652a8ea1c2, type: 2}
+    - {fileID: 4130826270432393, guid: ee1a19bf08ad8644fb3b4edc724e737f, type: 2}
+    - {fileID: 4396741267843634, guid: 9181c40f04b79104e985137653c906b2, type: 2}
+    - {fileID: 4360127486322154, guid: 48cadcdfa40f16f41844bd76616348af, type: 2}
+    - {fileID: 4324817883116020, guid: 387b37d6c5683c14abcfabbfb669d874, type: 2}
+    - {fileID: 4470032994752688, guid: acd000268e7e48447b1c7d06f4cc4d38, type: 2}
+    - {fileID: 4024016220506036, guid: 90bd85c4994b8b94b8f2eaf35d11fab2, type: 2}
+    - {fileID: 4503109462078865, guid: 21de5e28193f841438d51dae5e20d220, type: 2}
+    - {fileID: 4233493346128341, guid: aee571a9f9b364e48a0e3e964e5ded0a, type: 2}
+    - {fileID: 4118216403637229, guid: eb8d08ea5a1b72a4297070cce62929da, type: 2}
+    - {fileID: 4737708016635244, guid: 753f5e2bcc5b7ef428183efabaf18e69, type: 2}
+    - {fileID: 4646580612485635, guid: 4b07a7a1d4b237941b79f691bfef6cb2, type: 2}
+    - {fileID: 4353023179699235, guid: b73f318eb0357234cadaf294104dc698, type: 2}
+    - {fileID: 4506338298258415, guid: efe071b19fa30774aa8bfa927e0ea50b, type: 2}
+    - {fileID: 4776150447734741, guid: 41dc3ce9bb98a0d4caff9fd92c098756, type: 2}
+    poolLength:
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 500
+    - 50
+    poolLengthMax:
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 50
+    - 500
+    - 50
+    broadcastSpawnName: OnSpawned
+    broadcastDespawnName: OnDespawned
+    delayedSpawnInInstall: 0
+    objectsPerUpdate: 5
+    needBroadcasting: 1
+    optimizeSpawn: 0
+    targetFPS: 50
+    pooling: 1
+    needSort: 0
+    needParenting: 0
+    needDebug: 0
+  namer: WeaponRange

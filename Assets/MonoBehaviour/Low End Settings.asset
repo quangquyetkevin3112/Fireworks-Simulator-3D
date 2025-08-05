@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b902f8557f9f391195f299ad191ad394, type: 3}
+  m_Name: Low End Settings
+  m_EditorClassIdentifier:
+  GroupName: Low
+  settings:
+    qualityLevel: 0
+    masterTextureLimit: 1
+    antialiasing: 0
+    anisotropicFiltering: 0
+    shadowQuality: 0
+    shadowResolution: 0
+    shadowProjection: 0
+    shadowCascade: 0
+    softParticles: 0
+    realTimeReflections: 0
+    blendWeights: 1
+    vSync: 0
+    textureStreaming: 0
+    showFPS: 0
+    audioEnable: 1
+    postprocessing: 0
+    postprocessingquality: 1
+    postprocessingbloom: 0
+    postprocessinganamorphic: 0
+    postprocessingsunflares: 0
+    postprocessinglensdirt: 0
+    postprocessingvignetting: 0
+    touchsensitivity: 6
+    shadowDistance: 10
+    lodBias: 0.4
+    brightness: 1
+    hudScale: 1
+    volume: 1
+    limitFrameRate: 1
+    limitFrameRates:
+    - 120
+    - 30
+    - 60

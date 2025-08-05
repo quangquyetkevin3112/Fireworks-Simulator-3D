@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_NorthernLights
+  m_Shader: {fileID: 4800000, guid: e213f2b8df319bb488e319aa52c824c4, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _SampleTexture2D_17f49661fcb44d2289b30a6803977f14_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 50d804c6f3ee20045a8fd293f559f17e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleTexture2D_5b21032ee0df49e085108f88a46d9878_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 50d804c6f3ee20045a8fd293f559f17e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleTexture2D_62f87718b952470e8b1adff4eaccac22_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 26b1c93cc476cac4f881238a8dbc409e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleTexture2D_88ee2ed573ff4c7b8b17d813bb7710f2_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 50d804c6f3ee20045a8fd293f559f17e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleTexture2D_9e8165f9804e423ab6b26aec5a8b2d72_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 0fe442bf0a204c843b4bbcef9ab76f36, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleTexture2D_b7d342eefa684c1aa80cfd1985d8f11e_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 0fe442bf0a204c843b4bbcef9ab76f36, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleTexture2D_c0580207e0e74fd78e4de4a27fe0d41e_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: ab03d57a912009f48a399807170f5611, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SampleTexture2D_d22f672e1ccb4cc3a170c16815cc7476_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 26b1c93cc476cac4f881238a8dbc409e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaClip: 0
+      _BUILTIN_QueueControl: 0
+      _BUILTIN_QueueOffset: 0
+      _Blend: 0
+      _BumpScale: 1
+      _ClearCoatMask: 0
+      _ClearCoatSmoothness: 0
+      _Cull: 2
+      _Cutoff: 0.5
+      _DetailAlbedoMapScale: 1
+      _DetailNormalMapScale: 1
+      _DstBlend: 0
+      _EnvironmentReflections: 1
+      _GlossMapScale: 0
+      _Glossiness: 0
+      _GlossyReflections: 0
+      _Intensity: 1.5
+      _Metallic: 0
+      _OcclusionStrength: 1
+      _Opacity: 0.3
+      _Parallax: 0.005
+      _QueueControl: 0
+      _QueueOffset: 0
+      _ReceiveShadows: 1
+      _Smoothness: 0.5
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _Speed_1: -0.015
+      _Speed_2: -0.025
+      _SrcBlend: 1
+      _Surface: 0
+      _WorkflowMode: 1
+      _ZWrite: 1
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _Color: {r: 0.19607845, g: 1, b: 0.5411765, a: 1}
+      _ColorBottonLine: {r: 0.15294118, g: 0.8352942, b: 0.7254902, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []

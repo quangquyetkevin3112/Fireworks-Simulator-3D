@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1937841100709161
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4889418245757824}
+  - component: {fileID: 114973817760851584}
+  - component: {fileID: 114418278303115009}
+  - component: {fileID: 114903601693506454}
+  m_Layer: 0
+  m_Name: Player Controller
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4889418245757824
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1937841100709161}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114973817760851584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1937841100709161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1957096509, guid: b15aed85138a792c5b255170041ef87d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  CarPrefabs:
+  - {fileID: 1274679548864422, guid: 2090a1f46880e5343be1ee04506a6373, type: 2}
+  - {fileID: 1187973680725839, guid: b7224a5c37d5f374caa6de5d705efcdf, type: 2}
+  - {fileID: 1990000077630341, guid: 24089a5865fb60549a7fecdf4bc66203, type: 2}
+  - {fileID: 1390894174684227, guid: c475399aefd6c714298be0ec1eacd0ce, type: 2}
+  MaximumSpeed: 20
+  Drag: 5
+--- !u!114 &114418278303115009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1937841100709161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1851487011, guid: b15aed85138a792c5b255170041ef87d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  spline: {fileID: 0}
+  Speed: 0
+  lookForward: 1
+  reverse: 1
+  currentDistance: 0
+  currentClampedDistance: 0
+--- !u!114 &114903601693506454
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1937841100709161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1283557461, guid: 7033f03d09d1bd0032d912463ac99743, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  Group: 0
+  prefixField: -1
+  Synchronization: 3
+  OwnershipTransfer: 0
+  observableSearch: 0
+  ObservedComponents:
+  - {fileID: 114973817760851584}
+  sceneViewId: 0
+  InstantiationId: -1
+  isRuntimeInstantiated: 0

@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: rpgpp_lt_well_01 Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 40ac771953bbbb545ba1cdff151c645f, type: 2}
+  sourceMesh: {fileID: 4300000, guid: de9f767dbb5ce1e4f8615c43fbe18b38, type: 2}
+  sourceMeshHash:
+    data: 202794c59d2603f18624516752b83714774293f7
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 5
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: db7c32a2c0c0e3a42a230e7725217c03, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: 574aefbaf3df4e749949748f42fc4e29, type: 2}
+    - {fileID: 4300000, guid: 147e7b6c0c5c3a64f93abd1297bc8a38, type: 2}
+    - {fileID: 4300000, guid: 4e235e9409018ef41b618d08051959e2, type: 2}
+    - {fileID: 4300000, guid: 3a3148537e926264fbca98fd3452e91b, type: 2}
+    - {fileID: 4300000, guid: d270bd60cb5999b4f8162fe174512409, type: 2}
+    - {fileID: 4300000, guid: 795d32e72adb56b449a00657e77eff9e, type: 2}
+    - {fileID: 4300000, guid: 9977a06ff4e731f45a7d244e26a12e71, type: 2}
+    - {fileID: 4300000, guid: 5244b686a21970f4ea8549c1744edddf, type: 2}
+    - {fileID: 4300000, guid: 8fc2bde6a0ca21941b7094707be73eb1, type: 2}
+    - {fileID: 4300000, guid: feb5ceb784fba284ea4f689b846e5a7a, type: 2}
+    - {fileID: 4300000, guid: 7a13b47766978ac4b8f36c0b0f6b1bf6, type: 2}
+    - {fileID: 4300000, guid: 65f8347efcecee04b84890445e19ef45, type: 2}
+    - {fileID: 4300000, guid: 25cb9558ea7281946b25ba0d81eb136e, type: 2}
+    - {fileID: 4300000, guid: 0e2f976efe2c57a489b90c86827239c4, type: 2}
+    - {fileID: 4300000, guid: 8870272361e89454ebb7f7a3dc2f6d01, type: 2}
+    - {fileID: 4300000, guid: 5a0441ae20595be48b749d6f93d3c659, type: 2}
+    - {fileID: 4300000, guid: d713d5bce483bd942b85f8f9794051f6, type: 2}
+    - {fileID: 4300000, guid: 01c8a3140a3cab146b58dfa31564598c, type: 2}
+    - {fileID: 4300000, guid: b8ae641a9beddca4a84ab572d72aa88d, type: 2}
+    - {fileID: 4300000, guid: 85583b5ec0138f64b9054dd6437b655e, type: 2}
+    - {fileID: 4300000, guid: 57c68c514e8482d42ba87eda1eae14c6, type: 2}
+    - {fileID: 4300000, guid: ddddba5408af1ef4192af7bbc20ecd81, type: 2}
+    - {fileID: 4300000, guid: 53913e1f752e7e34ba18dd618f07e98f, type: 2}
+    - {fileID: 4300000, guid: ffec7bc9400147140968bc6a8296eb10, type: 2}
+    - {fileID: 4300000, guid: 9e196373838e4b14fb6ccfabaa1e035f, type: 2}
+    - {fileID: 4300000, guid: 39355497a3c626d47aee1a7400036f8d, type: 2}
+    - {fileID: 4300000, guid: 7db967219f1d3b94fa76404b43557722, type: 2}
+    - {fileID: 4300000, guid: 53b862e38e0e87146be91e648ae55c3f, type: 2}
+    - {fileID: 4300000, guid: 8b9c0664e40e54a41afc68b2b0d911a4, type: 2}
+    - {fileID: 4300000, guid: a7e095ae92056d04580587790db753fb, type: 2}
+    - {fileID: 4300000, guid: 772b812da068cac40b9b79931543b2a8, type: 2}
+    - {fileID: 4300000, guid: 1c00f98923ec1cf4088e2d15fa12afb1, type: 2}
+    - {fileID: 4300000, guid: 6a31fa03972d4ac4b85d270ed073966e, type: 2}
+    - {fileID: 4300000, guid: fd5b52f75f93d874eb09fc7333997d2e, type: 2}
+    - {fileID: 4300000, guid: 064b6169271d78540a4f9b5378544b2d, type: 2}
+    - {fileID: 4300000, guid: 777114fb518715a4b93c20276e50155f, type: 2}
+    - {fileID: 4300000, guid: 72fe9b4639ed6ca41917b0f455994b81, type: 2}
+    - {fileID: 4300000, guid: d12c85ba0a0b0104dbfd15e4987a84fc, type: 2}
+    - {fileID: 4300000, guid: 43bd0902a1137994da71efd8cfb13cc0, type: 2}
+    - {fileID: 4300000, guid: 73c7c01a64ba286489aa6e2b5f864e3b, type: 2}
+    - {fileID: 4300000, guid: 7b1114ab32c05bd479742b3bb0fe34a2, type: 2}
+    - {fileID: 4300000, guid: f12227697d732ed49a895a3e422882dd, type: 2}
+    - {fileID: 4300000, guid: 453733deeaa65474ca55872c37e61082, type: 2}
+    - {fileID: 4300000, guid: b130d7f0d8706bb4ea9b8231a7eb9275, type: 2}
+    - {fileID: 4300000, guid: 4e5defa1f45d3e246a0f526fa9b617aa, type: 2}
+    - {fileID: 4300000, guid: 830e397f1f7031145a1fc03c5b735841, type: 2}
+    - {fileID: 4300000, guid: c5e012764de807f40a98be1a34533786, type: 2}
+    - {fileID: 4300000, guid: c8c08b395b39c7b4488a30c72f484ba2, type: 2}
+    - {fileID: 4300000, guid: e31e6abc4ca02344e8a2680cf1f17c79, type: 2}
+    - {fileID: 4300000, guid: 95f5a75ef74a5ff40a169ab65a23f0c5, type: 2}
+    - {fileID: 4300000, guid: e200ccc17c05d354ebaa52dfd2011bf0, type: 2}
+    - {fileID: 4300000, guid: 38674bdd45b44e4449684caeaf34598c, type: 2}
+    - {fileID: 4300000, guid: d94b552985780034793014539b7b35c8, type: 2}
+    - {fileID: 4300000, guid: effec9840296354418420481c368684f, type: 2}
+    - {fileID: 4300000, guid: 1bd20bd8553cc714ba55dbf90a941d2e, type: 2}
+    - {fileID: 4300000, guid: a14b3434d0964334985181eeea5f1770, type: 2}
+    - {fileID: 4300000, guid: bd416a75feeb83f4a8306e585f07a3aa, type: 2}
+    - {fileID: 4300000, guid: f7397cb1ed76dcd408bcf62263f91a2c, type: 2}
+    - {fileID: 4300000, guid: 8eb8f71dddd4b2c43b838d7a5bb39fe8, type: 2}
+    - {fileID: 4300000, guid: a127bf8467c7e584a92c7cd67c666cb6, type: 2}
+    - {fileID: 4300000, guid: 0633e10a1390eab4aadbf3c9b400648e, type: 2}
+    - {fileID: 4300000, guid: f7f599c8774e31141b7a0c36e22c1667, type: 2}
+    - {fileID: 4300000, guid: 462ea2be56be23347ae113bb18c7ca8a, type: 2}
+    - {fileID: 4300000, guid: 62d0b2196e357154aa064453622fbb0c, type: 2}
+    hasColliderError: 0
+    numColliderFaces: 98
+    noInputError: 0
+  autoHullPreset: 1
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

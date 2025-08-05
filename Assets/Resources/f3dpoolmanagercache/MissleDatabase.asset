@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1890f9258cc7057568b10f1d33cc233b, type: 3}
+  m_Name: MissleDatabase
+  m_EditorClassIdentifier:
+  poolsName: []
+  pools:
+  - poolName: GeneratedPool
+    templates:
+    - {fileID: 4381640696212987, guid: 0b89de3666cba384ba527f7bad71f07f, type: 2}
+    - {fileID: 4926734556599757, guid: 2f212435d20067141b1ba5b4e182a2b4, type: 2}
+    poolLength:
+    - 30
+    - 30
+    poolLengthMax:
+    - 30
+    - 30
+    broadcastSpawnName: OnSpawned
+    broadcastDespawnName: OnDespawned
+    delayedSpawnInInstall: 0
+    objectsPerUpdate: 5
+    needBroadcasting: 1
+    optimizeSpawn: 1
+    targetFPS: 50
+    pooling: 1
+    needSort: 0
+    needParenting: 0
+    needDebug: 0
+  namer: MissleDatabase

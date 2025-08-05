@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: Ladder_2 Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 8cde9263765478649bebc2255eddf8c8, type: 2}
+  sourceMesh: {fileID: 4300000, guid: 36b8c117ddc4bf84f8145b23695196b6, type: 2}
+  sourceMeshHash:
+    data: 5b98f25ce92f09a631afc6f911a03d3256dd037c
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 5
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: ce534b7cc3e740142bb25160c046ac6f, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: fc2e7194ec386cf4dba45ea9ee1a0a51, type: 2}
+    - {fileID: 4300000, guid: 09790d2be3893e142b75ede1a7f40c4e, type: 2}
+    - {fileID: 4300000, guid: b8efd820759013341a7e8b88d1207011, type: 2}
+    - {fileID: 4300000, guid: 33d4123db120c984aacb42a94a696222, type: 2}
+    - {fileID: 4300000, guid: 45f386974d9fc8148a345d68302350e7, type: 2}
+    - {fileID: 4300000, guid: 9e520877a74bbba429f452457a920614, type: 2}
+    - {fileID: 4300000, guid: d705a245a472b8b45ba65f5e551ccd9f, type: 2}
+    - {fileID: 4300000, guid: 27a917f9d7dcc5146b0bad380b9a8eaa, type: 2}
+    - {fileID: 4300000, guid: 3c96ec4dfe5332f4c97a0933c655e378, type: 2}
+    - {fileID: 4300000, guid: 38040bbaea62b7947bb9a3bf3b05efc9, type: 2}
+    - {fileID: 4300000, guid: e857e1decdba4b24dbdda598f58ef0ed, type: 2}
+    - {fileID: 4300000, guid: e0a09550a4c69764c967e922bce54ad8, type: 2}
+    - {fileID: 4300000, guid: 5a3516e93c7d51a4e967b59cae45fed0, type: 2}
+    - {fileID: 4300000, guid: f88179b20260fe246859b53d05368b08, type: 2}
+    - {fileID: 4300000, guid: f28b5b1611a6a414483956f1e6650279, type: 2}
+    - {fileID: 4300000, guid: e9f23a076aa4c20438bed6be127fca91, type: 2}
+    - {fileID: 4300000, guid: 6c54542bc0948fb45b4afedad8d33faa, type: 2}
+    - {fileID: 4300000, guid: d10a0af6405727a4cbd4676e8a372c7e, type: 2}
+    - {fileID: 4300000, guid: 86d3c318408c9f249bb8280d19a236e1, type: 2}
+    - {fileID: 4300000, guid: 6778ca2e8ef456944bdb9bfb36b3ff2c, type: 2}
+    - {fileID: 4300000, guid: 4440984d83128ef41a54b99ba728f099, type: 2}
+    - {fileID: 4300000, guid: bb10b6659c893ed4a95a687251c59537, type: 2}
+    - {fileID: 4300000, guid: 271c1a8ddc9628241b124f560393c7fc, type: 2}
+    - {fileID: 4300000, guid: 1dcd2d213e4aed44f89a416996272158, type: 2}
+    - {fileID: 4300000, guid: 9dc36aeffbbcb7d49b55742b53f170e0, type: 2}
+    - {fileID: 4300000, guid: 7e554785c17a3634eb2d0b57869a8cf8, type: 2}
+    - {fileID: 4300000, guid: ff913b817dce96045957bbf2f308e4dd, type: 2}
+    - {fileID: 4300000, guid: f68cb077db8d31b46b574693b995d5e8, type: 2}
+    - {fileID: 4300000, guid: e09ba369990b552469c22244c4bf3fbe, type: 2}
+    - {fileID: 4300000, guid: 8d6e9df233035554799fcdf8f35ea015, type: 2}
+    hasColliderError: 0
+    numColliderFaces: 36
+    noInputError: 0
+  autoHullPreset: 0
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Model_Skyline by BUMSTRUM(3DMaesen) (Prototype)_WheelBlur
+  m_Shader: {fileID: 4800000, guid: d09a2720738bdba4a8863ec2f7e8abd5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _NormalMap:
+        m_Texture: {fileID: 2800000, guid: aa06931b0339738428dea11001d7f521, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WheelBlurTexture:
+        m_Texture: {fileID: 2800000, guid: a146add34a24e214988b8f4452b74fea, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BlurIntensity: 1
+      _Metallic: 0.5
+      _NormalMapIntensity: 1
+      _Smoothness: 0.5
+      __dirty: 0
+    m_Colors:
+      _RimColor: {r: 0.3773585, g: 0.3773585, b: 0.3773585, a: 1}
+  m_BuildTextureStacks: []

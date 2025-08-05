@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LevelCompletePopup
+  m_Controller: {fileID: 9100000, guid: 1b60699959d83724084d7d30520c1bfc, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c3e86b6d30913cc4bab1193592bff620, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 33598e1bd69cc394b8150b5bdda65e63, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 92b35fbf744e6454ab659cad06c65a3d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ac9dffffe1e1a5a479e3b9ee40aad59f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 20af521c31f7ac442906f070c0588fb2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: db347ffbade6f2b42a7561f45d4c33cc, type: 2}

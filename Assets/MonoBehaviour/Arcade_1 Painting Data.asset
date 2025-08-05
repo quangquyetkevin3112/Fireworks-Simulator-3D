@@ -1,0 +1,712 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: Arcade_1 Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 35a8b40285cbc974492e5c9bdebf3d2b, type: 2}
+  sourceMesh: {fileID: 4300000, guid: e9260ee335e2fae4aa6e2e0748b64d64, type: 2}
+  sourceMeshHash:
+    data: 6a06baf17de07e731e896133b1e1f6890806c6e4
+  activeHull: 1
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 1
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 799
+    - 800
+    - 918
+    - 917
+    cachedTriangleVertices:
+    - {x: 0.97272724, y: 0.1272727, z: 0.690909}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 0.1272727, z: 0.690909}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 0.1272727, z: 0.690909}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.099999964, z: 0.690909}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 0.099999964, z: 0.690909}
+    - {x: -1, y: 0.099999964, z: 0.690909}
+    collisionMesh: {fileID: 4300000, guid: 3e2c5557cc2abe947adff9b2e9a99711, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: 8acfc5c2849e13b41a98cde2114bc527, type: 2}
+    - {fileID: 4300000, guid: ca592148383b28b43a1682259e7f77f5, type: 2}
+    - {fileID: 4300000, guid: d48ca70943606c2489ddfb103a847829, type: 2}
+    - {fileID: 4300000, guid: ac8af2aa451b4154ca41a023cc9ae734, type: 2}
+    - {fileID: 4300000, guid: 9d5297a288ef98b4daccb55637dcee78, type: 2}
+    - {fileID: 4300000, guid: 81643a23ec76dcd4792bbae069ca09a8, type: 2}
+    - {fileID: 4300000, guid: 32e5172ccfc193146bd8ebb89754a009, type: 2}
+    - {fileID: 4300000, guid: 011e063ea299dcd4a933f1f2b6ea81a1, type: 2}
+    - {fileID: 4300000, guid: 4980970ded625474b8d69fa8695c137c, type: 2}
+    - {fileID: 4300000, guid: ce9534723a814fd4d8f8e368b68ba768, type: 2}
+    - {fileID: 4300000, guid: cbd746ad77d06764c9844201c9ecbc00, type: 2}
+    - {fileID: 4300000, guid: d0b146e113a449044b7f37ef35dd1bd5, type: 2}
+    - {fileID: 4300000, guid: 649eb3726bd5fd84d82179b89125a4b6, type: 2}
+    hasColliderError: 0
+    numColliderFaces: 12
+    noInputError: 0
+  - name: Hull 2
+    isVisible: 1
+    type: 0
+    colour: {r: 1, g: 0, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 990
+    - 989
+    - 992
+    - 991
+    cachedTriangleVertices:
+    - {x: 0.015151484, y: 0.11212118, z: 0.6999999}
+    - {x: 0.015151484, y: 0.6878787, z: -0.6818182}
+    - {x: 0.015151484, y: 0.6878787, z: 0.6999999}
+    - {x: 0.015151484, y: 0.11212118, z: 0.6999999}
+    - {x: 0.015151484, y: 0.11212118, z: -0.6818182}
+    - {x: 0.015151484, y: 0.6878787, z: -0.6818182}
+    - {x: -0.015151545, y: 0.11212118, z: -0.6818182}
+    - {x: -0.015151545, y: 0.6878787, z: 0.6999999}
+    - {x: -0.015151545, y: 0.6878787, z: -0.6818182}
+    - {x: -0.015151545, y: 0.11212118, z: -0.6818182}
+    - {x: -0.015151545, y: 0.11212118, z: 0.6999999}
+    - {x: -0.015151545, y: 0.6878787, z: 0.6999999}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  - name: Hull 3
+    isVisible: 1
+    type: 0
+    colour: {r: 1, g: 1, b: 0, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 958
+    - 957
+    - 982
+    - 981
+    - 983
+    - 984
+    - 959
+    - 960
+    cachedTriangleVertices:
+    - {x: 0.009090878, y: 0.58787876, z: -0.22121215}
+    - {x: 0.98181814, y: 0.58787876, z: -0.6969697}
+    - {x: 0.009090878, y: 0.58787876, z: -0.6969697}
+    - {x: 0.009090878, y: 0.58787876, z: -0.22121215}
+    - {x: 0.98181814, y: 0.58787876, z: -0.22121215}
+    - {x: 0.98181814, y: 0.58787876, z: -0.6969697}
+    - {x: -0.9818182, y: 0.58787876, z: -0.6969697}
+    - {x: -0.00909094, y: 0.58787876, z: -0.22121215}
+    - {x: -0.00909094, y: 0.58787876, z: -0.6969697}
+    - {x: -0.9818182, y: 0.58787876, z: -0.6969697}
+    - {x: -0.9818182, y: 0.58787876, z: -0.22121215}
+    - {x: -0.00909094, y: 0.58787876, z: -0.22121215}
+    - {x: -0.9818182, y: 0.5636363, z: -0.22121215}
+    - {x: -0.9818182, y: 0.5636363, z: -0.6969697}
+    - {x: -0.00909094, y: 0.5636363, z: -0.6969697}
+    - {x: -0.9818182, y: 0.5636363, z: -0.22121215}
+    - {x: -0.00909094, y: 0.5636363, z: -0.6969697}
+    - {x: -0.00909094, y: 0.5636363, z: -0.22121215}
+    - {x: 0.009090878, y: 0.5636363, z: -0.6969697}
+    - {x: 0.98181814, y: 0.5636363, z: -0.6969697}
+    - {x: 0.98181814, y: 0.5636363, z: -0.22121215}
+    - {x: 0.009090878, y: 0.5636363, z: -0.6969697}
+    - {x: 0.98181814, y: 0.5636363, z: -0.22121215}
+    - {x: 0.009090878, y: 0.5636363, z: -0.22121215}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  - name: Hull 4
+    isVisible: 1
+    type: 1
+    colour: {r: 1, g: 0, b: 0, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 769
+    - 770
+    - 772
+    - 773
+    - 774
+    - 851
+    - 878
+    - 852
+    - 877
+    - 876
+    - 873
+    - 872
+    cachedTriangleVertices:
+    - {x: 0.97272724, y: 0.6545454, z: 0.64545447}
+    - {x: 0.97272724, y: 0.6999999, z: 0.5333333}
+    - {x: 0.97272724, y: 0.1272727, z: 0.690909}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 0.1272727, z: 0.690909}
+    - {x: 0.97272724, y: 0.6999999, z: 0.5333333}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 0.6999999, z: 0.5333333}
+    - {x: 0.97272724, y: 0.6999999, z: 0.057575725}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 0.6999999, z: 0.057575725}
+    - {x: 0.97272724, y: 0.7272727, z: -0.08181821}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 0.7272727, z: -0.08181821}
+    - {x: 0.97272724, y: 0.80606055, z: -0.20000002}
+    - {x: 0.99999994, y: 0.7272727, z: -0.08181821}
+    - {x: 0.97272724, y: 0.80606055, z: -0.20000002}
+    - {x: 0.97272724, y: 0.7272727, z: -0.08181821}
+    - {x: 0.99999994, y: 0.7272727, z: -0.08181821}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 0.80606055, z: -0.20000002}
+    - {x: 0.99999994, y: 0.7272727, z: -0.08181821}
+    - {x: 0.99999994, y: 0.80606055, z: -0.20000002}
+    - {x: 0.97272724, y: 0.80606055, z: -0.20000002}
+    - {x: 0.99999994, y: 0.6999999, z: 0.057575725}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 0.7272727, z: -0.08181821}
+    - {x: 0.99999994, y: 0.6999999, z: 0.5333333}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 0.6999999, z: 0.057575725}
+    - {x: 0.99999994, y: 0.6999999, z: 0.5333333}
+    - {x: 0.99999994, y: 0.099999964, z: 0.690909}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 0.099999964, z: 0.690909}
+    - {x: 0.99999994, y: 0.6999999, z: 0.5333333}
+    - {x: 0.99999994, y: 0.6545454, z: 0.64545447}
+    collisionMesh: {fileID: 4300000, guid: d632d34f1570b5945965dd3c05450290, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 16
+    noInputError: 0
+  - name: Hull 5
+    isVisible: 1
+    type: 1
+    colour: {r: 0, g: 1, b: 0, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 775
+    - 776
+    - 777
+    - 778
+    - 881
+    - 882
+    - 880
+    - 879
+    cachedTriangleVertices:
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 0.80606055, z: -0.20000002}
+    - {x: 0.97272724, y: 0.9242424, z: -0.2818182}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 0.9242424, z: -0.2818182}
+    - {x: 0.97272724, y: 1.0636363, z: -0.30909094}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 1.0636363, z: -0.30909094}
+    - {x: 0.97272724, y: 1.7090908, z: -0.30909094}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.97272724, y: 1.7090908, z: -0.30909094}
+    - {x: 0.97272724, y: 1.8, z: -0.6818182}
+    - {x: 0.99999994, y: 1.7090908, z: -0.30909094}
+    - {x: 0.99999994, y: 1.0636363, z: -0.30909094}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 1.7090908, z: -0.30909094}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 1.8, z: -0.7090909}
+    - {x: 0.99999994, y: 0.9242424, z: -0.2818182}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 1.0636363, z: -0.30909094}
+    - {x: 0.99999994, y: 0.80606055, z: -0.20000002}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: 0.99999994, y: 0.9242424, z: -0.2818182}
+    collisionMesh: {fileID: 4300000, guid: f7237a0a1077e1f478d9e39a77c30296, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 12
+    noInputError: 0
+  - name: Hull 6
+    isVisible: 1
+    type: 1
+    colour: {r: 0, g: 0, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 754
+    - 755
+    - 757
+    - 762
+    - 913
+    - 915
+    - 907
+    - 908
+    cachedTriangleVertices:
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: 0.9242424, y: 1.8, z: -0.6818182}
+    - {x: -0.92424244, y: 1.8, z: -0.6818182}
+    - {x: 0.97272724, y: 0.1272727, z: -0.6818182}
+    - {x: -0.92424244, y: 1.8, z: -0.6818182}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.92424244, y: 1.8, z: -0.6818182}
+    - {x: 0.9242424, y: 1.8, z: -0.6818182}
+    - {x: 0.7363636, y: 2.1, z: -0.6818182}
+    - {x: -0.92424244, y: 1.8, z: -0.6818182}
+    - {x: 0.7363636, y: 2.1, z: -0.6818182}
+    - {x: -0.73636365, y: 2.1, z: -0.6818182}
+    - {x: 0.9242424, y: 1.8, z: -0.7090909}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -0.92424244, y: 1.8, z: -0.7090909}
+    - {x: 0.9242424, y: 1.8, z: -0.7090909}
+    - {x: 0.99999994, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: 0.7363636, y: 2.1, z: -0.7090909}
+    - {x: 0.9242424, y: 1.8, z: -0.7090909}
+    - {x: -0.92424244, y: 1.8, z: -0.7090909}
+    - {x: 0.7363636, y: 2.1, z: -0.7090909}
+    - {x: -0.92424244, y: 1.8, z: -0.7090909}
+    - {x: -0.73636365, y: 2.1, z: -0.7090909}
+    collisionMesh: {fileID: 4300000, guid: 2d45771575666564780a4319b89c78aa, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 20
+    noInputError: 0
+  - name: Hull 7
+    isVisible: 1
+    type: 1
+    colour: {r: 1, g: 0.5, b: 0, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 898
+    - 897
+    - 896
+    - 895
+    - 818
+    - 817
+    - 791
+    - 792
+    - 793
+    - 794
+    - 756
+    cachedTriangleVertices:
+    - {x: -1, y: 1.7090908, z: -0.30909094}
+    - {x: -1, y: 1.8, z: -0.7090909}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 1.7090908, z: -0.30909094}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 1.0636363, z: -0.30909094}
+    - {x: -1, y: 1.0636363, z: -0.30909094}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.9242424, z: -0.2818182}
+    - {x: -1, y: 0.9242424, z: -0.2818182}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.80606055, z: -0.20000002}
+    - {x: -1, y: 0.9242424, z: -0.2818182}
+    - {x: -1, y: 0.80606055, z: -0.20000002}
+    - {x: -0.9727273, y: 0.80606055, z: -0.20000002}
+    - {x: -1, y: 0.9242424, z: -0.2818182}
+    - {x: -0.9727273, y: 0.80606055, z: -0.20000002}
+    - {x: -0.9727273, y: 0.9242424, z: -0.2818182}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 0.9242424, z: -0.2818182}
+    - {x: -0.9727273, y: 0.80606055, z: -0.20000002}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 1.0636363, z: -0.30909094}
+    - {x: -0.9727273, y: 0.9242424, z: -0.2818182}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 1.7090908, z: -0.30909094}
+    - {x: -0.9727273, y: 1.0636363, z: -0.30909094}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 1.8, z: -0.6818182}
+    - {x: -0.9727273, y: 1.7090908, z: -0.30909094}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.92424244, y: 1.8, z: -0.6818182}
+    - {x: -0.9727273, y: 1.8, z: -0.6818182}
+    collisionMesh: {fileID: 4300000, guid: 2bdc7ede5fbcd9841842943f17b05ecb, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 14
+    noInputError: 0
+  - name: Hull 8
+    isVisible: 1
+    type: 1
+    colour: {r: 1, g: 0, b: 0.5, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 894
+    - 893
+    - 892
+    - 890
+    - 790
+    - 789
+    - 788
+    - 785
+    - 784
+    - 889
+    cachedTriangleVertices:
+    - {x: -1, y: 0.80606055, z: -0.20000002}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.7272727, z: -0.08181821}
+    - {x: -1, y: 0.7272727, z: -0.08181821}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.6999999, z: 0.057575725}
+    - {x: -1, y: 0.6999999, z: 0.5333333}
+    - {x: -1, y: 0.6999999, z: 0.057575725}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.6999999, z: 0.5333333}
+    - {x: -1, y: 0.099999964, z: -0.7090909}
+    - {x: -1, y: 0.099999964, z: 0.690909}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 0.80606055, z: -0.20000002}
+    - {x: -0.9727273, y: 0.7272727, z: -0.08181821}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 0.7272727, z: -0.08181821}
+    - {x: -0.9727273, y: 0.6999999, z: 0.057575725}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 0.6999999, z: 0.057575725}
+    - {x: -0.9727273, y: 0.6999999, z: 0.5333333}
+    - {x: -0.9727273, y: 0.1272727, z: -0.6818182}
+    - {x: -0.9727273, y: 0.6999999, z: 0.5333333}
+    - {x: -0.9727273, y: 0.1272727, z: 0.690909}
+    - {x: -0.9727273, y: 0.1272727, z: 0.690909}
+    - {x: -0.9727273, y: 0.6999999, z: 0.5333333}
+    - {x: -0.9727273, y: 0.6545454, z: 0.64545447}
+    - {x: -1, y: 0.6545454, z: 0.64545447}
+    - {x: -1, y: 0.6999999, z: 0.5333333}
+    - {x: -1, y: 0.099999964, z: 0.690909}
+    collisionMesh: {fileID: 4300000, guid: 9901874ceb691844390faf2c5ff09f24, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 16
+    noInputError: 0
+  - name: Hull 9
+    isVisible: 1
+    type: 1
+    colour: {r: 0.5, g: 1, b: 0, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 685
+    - 686
+    - 680
+    - 681
+    - 687
+    - 691
+    - 744
+    - 740
+    - 745
+    - 749
+    - 739
+    - 738
+    cachedTriangleVertices:
+    - {x: -0.8636364, y: 0.11212118, z: 0.7090908}
+    - {x: 0.8636363, y: 0.6969696, z: 0.7090908}
+    - {x: -0.8636364, y: 0.6969696, z: 0.7090908}
+    - {x: -0.8636364, y: 0.11212118, z: 0.7090908}
+    - {x: 0.8636363, y: 0.11212118, z: 0.7090908}
+    - {x: 0.8636363, y: 0.6969696, z: 0.7090908}
+    - {x: -1, y: 0.2484848, z: 0.7090908}
+    - {x: -0.8636364, y: 0.11212118, z: 0.7090908}
+    - {x: -0.8636364, y: 0.6969696, z: 0.7090908}
+    - {x: -1, y: 0.2484848, z: 0.7090908}
+    - {x: -0.8636364, y: 0.6969696, z: 0.7090908}
+    - {x: -1, y: 0.5636363, z: 0.7090908}
+    - {x: 0.99999994, y: 0.5636363, z: 0.7090908}
+    - {x: 0.8636363, y: 0.6969696, z: 0.7090908}
+    - {x: 0.8636363, y: 0.11212118, z: 0.7090908}
+    - {x: 0.99999994, y: 0.5636363, z: 0.7090908}
+    - {x: 0.8636363, y: 0.11212118, z: 0.7090908}
+    - {x: 0.99999994, y: 0.2484848, z: 0.7090908}
+    - {x: 0.8636363, y: 0.11212118, z: 0.6878787}
+    - {x: -0.8636364, y: 0.6969696, z: 0.6878787}
+    - {x: 0.8636363, y: 0.6969696, z: 0.6878787}
+    - {x: 0.8636363, y: 0.11212118, z: 0.6878787}
+    - {x: -0.8636364, y: 0.11212118, z: 0.6878787}
+    - {x: -0.8636364, y: 0.6969696, z: 0.6878787}
+    - {x: 0.99999994, y: 0.2484848, z: 0.6878787}
+    - {x: 0.8636363, y: 0.11212118, z: 0.6878787}
+    - {x: 0.8636363, y: 0.6969696, z: 0.6878787}
+    - {x: 0.99999994, y: 0.2484848, z: 0.6878787}
+    - {x: 0.8636363, y: 0.6969696, z: 0.6878787}
+    - {x: 0.99999994, y: 0.5636363, z: 0.6878787}
+    - {x: -1, y: 0.5636363, z: 0.6878787}
+    - {x: -0.8636364, y: 0.6969696, z: 0.6878787}
+    - {x: -0.8636364, y: 0.11212118, z: 0.6878787}
+    - {x: -1, y: 0.5636363, z: 0.6878787}
+    - {x: -0.8636364, y: 0.11212118, z: 0.6878787}
+    - {x: -1, y: 0.2484848, z: 0.6878787}
+    collisionMesh: {fileID: 4300000, guid: 322a9da4e171e5a4b93f4875539517dd, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 28
+    noInputError: 0
+  - name: Hull 10
+    isVisible: 1
+    type: 0
+    colour: {r: 0, g: 1, b: 0.5, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 986
+    - 985
+    - 988
+    - 987
+    cachedTriangleVertices:
+    - {x: -0.9818182, y: 1.1333333, z: -0.6969697}
+    - {x: -0.32121214, y: 1.1333333, z: -0.42727274}
+    - {x: -0.32121214, y: 1.1333333, z: -0.6969697}
+    - {x: -0.9818182, y: 1.1333333, z: -0.6969697}
+    - {x: -0.9818182, y: 1.1333333, z: -0.42727274}
+    - {x: -0.32121214, y: 1.1333333, z: -0.42727274}
+    - {x: -0.9818182, y: 1.1090908, z: -0.42727274}
+    - {x: -0.32121214, y: 1.1090908, z: -0.6969697}
+    - {x: -0.32121214, y: 1.1090908, z: -0.42727274}
+    - {x: -0.9818182, y: 1.1090908, z: -0.42727274}
+    - {x: -0.9818182, y: 1.1090908, z: -0.6969697}
+    - {x: -0.32121214, y: 1.1090908, z: -0.6969697}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  - name: Hull 11
+    isVisible: 1
+    type: 0
+    colour: {r: 0.5, g: 0, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 963
+    - 964
+    - 962
+    - 961
+    cachedTriangleVertices:
+    - {x: 0.32121208, y: 1.1090908, z: -0.6969697}
+    - {x: 0.98181814, y: 1.1090908, z: -0.6969697}
+    - {x: 0.98181814, y: 1.1090908, z: -0.42727274}
+    - {x: 0.32121208, y: 1.1090908, z: -0.6969697}
+    - {x: 0.98181814, y: 1.1090908, z: -0.42727274}
+    - {x: 0.32121208, y: 1.1090908, z: -0.42727274}
+    - {x: 0.32121208, y: 1.1333333, z: -0.42727274}
+    - {x: 0.98181814, y: 1.1333333, z: -0.6969697}
+    - {x: 0.32121208, y: 1.1333333, z: -0.6969697}
+    - {x: 0.32121208, y: 1.1333333, z: -0.42727274}
+    - {x: 0.98181814, y: 1.1333333, z: -0.42727274}
+    - {x: 0.98181814, y: 1.1333333, z: -0.6969697}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  - name: Hull 12
+    isVisible: 1
+    type: 0
+    colour: {r: 0, g: 0.5, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 950
+    - 949
+    - 951
+    - 952
+    cachedTriangleVertices:
+    - {x: 0.64242417, y: 1.6272726, z: -0.42727274}
+    - {x: 0.98181814, y: 1.6272726, z: -0.6969697}
+    - {x: 0.64242417, y: 1.6272726, z: -0.6969697}
+    - {x: 0.64242417, y: 1.6272726, z: -0.42727274}
+    - {x: 0.98181814, y: 1.6272726, z: -0.42727274}
+    - {x: 0.98181814, y: 1.6272726, z: -0.6969697}
+    - {x: 0.64242417, y: 1.6030302, z: -0.6969697}
+    - {x: 0.98181814, y: 1.6030302, z: -0.6969697}
+    - {x: 0.98181814, y: 1.6030302, z: -0.42727274}
+    - {x: 0.64242417, y: 1.6030302, z: -0.6969697}
+    - {x: 0.98181814, y: 1.6030302, z: -0.42727274}
+    - {x: 0.64242417, y: 1.6030302, z: -0.42727274}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  - name: Hull 13
+    isVisible: 1
+    type: 0
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 976
+    - 975
+    - 974
+    - 973
+    cachedTriangleVertices:
+    - {x: -0.9818182, y: 1.6030302, z: -0.42727274}
+    - {x: -0.6424242, y: 1.6030302, z: -0.6969697}
+    - {x: -0.6424242, y: 1.6030302, z: -0.42727274}
+    - {x: -0.9818182, y: 1.6030302, z: -0.42727274}
+    - {x: -0.9818182, y: 1.6030302, z: -0.6969697}
+    - {x: -0.6424242, y: 1.6030302, z: -0.6969697}
+    - {x: -0.9818182, y: 1.6272726, z: -0.6969697}
+    - {x: -0.6424242, y: 1.6272726, z: -0.42727274}
+    - {x: -0.6424242, y: 1.6272726, z: -0.6969697}
+    - {x: -0.9818182, y: 1.6272726, z: -0.6969697}
+    - {x: -0.9818182, y: 1.6272726, z: -0.42727274}
+    - {x: -0.6424242, y: 1.6272726, z: -0.42727274}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  autoHullPreset: 0
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

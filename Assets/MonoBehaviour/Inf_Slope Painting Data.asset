@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: Inf_Slope Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 32b9e11c625224c49aeaedd2acdd90c6, type: 2}
+  sourceMesh: {fileID: 4300000, guid: 53dc23cebc528064090b8bb5cac6e326, type: 2}
+  sourceMeshHash:
+    data: cbc95e023e937f623a489fbfb781eeeae903f7ae
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 5
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 1
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: 299e9d32cad4bc9469a639731080f582, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: 07499da1dd9ab5d46a1e5e3bd1398d11, type: 2}
+    - {fileID: 4300000, guid: c2f51f4565d9bdc42b79592af4c6dda0, type: 2}
+    - {fileID: 4300000, guid: 33730d309b70bec49aee7099701c81ee, type: 2}
+    - {fileID: 4300000, guid: 7aa2dd8a748a9ea4f9cdf917976be6ef, type: 2}
+    - {fileID: 4300000, guid: dd2f4c3f35aeaa2418e64d47d23ea4be, type: 2}
+    hasColliderError: 1
+    numColliderFaces: 390
+    noInputError: 0
+  autoHullPreset: 1
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: WoodenParkChair (1) Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 958fd7c45d797f84a80e0dc609b7891a, type: 2}
+  sourceMesh: {fileID: 4300000, guid: 922834c8bea25be45825c7d4c3350e79, type: 2}
+  sourceMeshHash:
+    data: a7f0d1b242e05f48baff163c91d7c0913669910d
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 5
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: 1c7c0aa1e40540b47801b1e660394b08, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: 2d5e13a246221514aa2f4a0a7522eb57, type: 2}
+    - {fileID: 4300000, guid: 51cab4d8e7960ba49a95e0a0a9228fec, type: 2}
+    - {fileID: 4300000, guid: f22275d6a4973314b9a4065ad9e571cb, type: 2}
+    - {fileID: 4300000, guid: 37c2e4c9084d2e34b9103e3df42ab0a3, type: 2}
+    - {fileID: 4300000, guid: 7fc9afe7c9c3bc445839a24163ac7dc7, type: 2}
+    - {fileID: 4300000, guid: fa4dbf3212c2b904ea46881f8c189adc, type: 2}
+    - {fileID: 4300000, guid: 5a0bd8b9e44fd5642be6d610d015bdd3, type: 2}
+    - {fileID: 4300000, guid: 95b379e930272064080e0ca070394b10, type: 2}
+    - {fileID: 4300000, guid: 326e66366a899564ab2fbcf38507d954, type: 2}
+    - {fileID: 4300000, guid: 95b631e05aad3be40bff518cd4d0cd7f, type: 2}
+    - {fileID: 4300000, guid: df3f209c48dd2f5469a567b9eec2305d, type: 2}
+    - {fileID: 4300000, guid: d63a717719c038e4d821960bb23d5f8f, type: 2}
+    - {fileID: 4300000, guid: dd375a3dcc4061c4f8104c70b5d6e394, type: 2}
+    - {fileID: 4300000, guid: 7489687816e12c747b5f2e9b7150a54e, type: 2}
+    - {fileID: 4300000, guid: 1ddddce917b1b36419e71d6660544aaa, type: 2}
+    - {fileID: 4300000, guid: 65368f151b7b25a4ba2047c5bfe95788, type: 2}
+    - {fileID: 4300000, guid: a6b2f83aaaed1c64298118276c5d883b, type: 2}
+    - {fileID: 4300000, guid: 2e14d00a221d37e48acf1d3a18f06927, type: 2}
+    - {fileID: 4300000, guid: 4897a27128d7c404fb8ef2a96c637719, type: 2}
+    hasColliderError: 0
+    numColliderFaces: 42
+    noInputError: 0
+  autoHullPreset: 1
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

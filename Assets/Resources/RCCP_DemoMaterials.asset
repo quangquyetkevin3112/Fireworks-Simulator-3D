@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6ad0fa6641d2aa0d91cff83833fc61b, type: 3}
+  m_Name: RCCP_DemoMaterials
+  m_EditorClassIdentifier:
+  instanceId: 1
+  demoMaterials: []
+  vehicleBodyMaterials: []
+  wheelBlurMaterials:
+  - {fileID: 2100000, guid: 99d22133d2f7ced43bbb1bde23c51866, type: 2}
+  - {fileID: 2100000, guid: f47e6babd350ec64483db7238f6c75e0, type: 2}
+  - {fileID: 2100000, guid: b4b404b619b322940a120edfe8f7d44a, type: 2}
+  - {fileID: 2100000, guid: 22989fa6e39873042a2416925659b2c6, type: 2}
+  - {fileID: 2100000, guid: 4742f0283c130b446a79fc1f93495d83, type: 2}
+  - {fileID: 2100000, guid: 500608ae63162fd4fb6e047e930e6bd8, type: 2}
+  - {fileID: 2100000, guid: efaa6a526591e2e4c843102e109326b6, type: 2}
+  - {fileID: 2100000, guid: 1ef8ef7cc2c8dd941afbdb89e02c337c, type: 2}
+  - {fileID: 2100000, guid: 6bf760794a36180468fb324a50a4c1a6, type: 2}
+  - {fileID: 2100000, guid: 28217dc01ea16e2408dc35675ca646b9, type: 2}
+  - {fileID: 2100000, guid: 599ebd4364461cf499973da2fb284c6d, type: 2}
+  - {fileID: 2100000, guid: fd6f8045c0c02ce459d7195a8c4e9d9c, type: 2}
+  - {fileID: 2100000, guid: dd355099c7d6bc84eaa0be85d4632019, type: 2}
+  - {fileID: 0}

@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: Tower_4 (1) Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 3c648142873f4c14d9c052cc52926c32, type: 2}
+  sourceMesh: {fileID: 4300000, guid: ce9bc4c6da78b2f4e88ace52ced8afac, type: 2}
+  sourceMeshHash:
+    data: e7d6d839ee50cdd257974605710ff55802aa7472
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 5
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: 834ae3a9a16fe18419eb1fc6b474f08e, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: 407cf9fe2502f1d4585de1ebbc8b77c0, type: 2}
+    - {fileID: 4300000, guid: dc89fe915bd6c8847be0841d51d3ebbc, type: 2}
+    - {fileID: 4300000, guid: f679ab567821a4648bd7dafbc010823b, type: 2}
+    - {fileID: 4300000, guid: 9a4db5d219f125c4fa6a73afcc879b25, type: 2}
+    - {fileID: 4300000, guid: 84ef2b380f732e24d964f2566bc4d5f0, type: 2}
+    - {fileID: 4300000, guid: f12202fcbb3f9584b9f6a7d877ae5243, type: 2}
+    - {fileID: 4300000, guid: a27d737b0130faa41958602277c890a0, type: 2}
+    - {fileID: 4300000, guid: 32b5db315635de441899fd10e65c6707, type: 2}
+    - {fileID: 4300000, guid: 3bb1346610f982547bcaabc485e060e2, type: 2}
+    - {fileID: 4300000, guid: 3333deee677b1ca4bb92996830702d63, type: 2}
+    - {fileID: 4300000, guid: 11951950031343a4eb147214e4b5ab0b, type: 2}
+    - {fileID: 4300000, guid: d3fbf88bd4f38054182074dd472eec83, type: 2}
+    - {fileID: 4300000, guid: 9e90ba758df71d34e9f330e94073c4c8, type: 2}
+    - {fileID: 4300000, guid: 03e5aa6f79a29b045a9732c3cd1118cc, type: 2}
+    - {fileID: 4300000, guid: 34c92c3f626dbce46bbb51b1b208d79a, type: 2}
+    - {fileID: 4300000, guid: 61f1acb19ee01864cbc98b6cab6c4aef, type: 2}
+    - {fileID: 4300000, guid: 3611e6a3486d23a4f91e84a871f022c9, type: 2}
+    - {fileID: 4300000, guid: a9fde9992d8b0c84388445fe626dcf51, type: 2}
+    - {fileID: 4300000, guid: a33f0c0025eede94cb260c4a8291bcc3, type: 2}
+    - {fileID: 4300000, guid: 3aba56db3412f5c41a90d159866e504c, type: 2}
+    - {fileID: 4300000, guid: be1be8ab2be6faf40acbfe16cf234639, type: 2}
+    - {fileID: 4300000, guid: 983ffa1e7931bdb449a2d0a2dbe30384, type: 2}
+    - {fileID: 4300000, guid: 230f0667ea46f98499f68194f81498c6, type: 2}
+    - {fileID: 4300000, guid: 759b473ff3633d64284c8acead5ef251, type: 2}
+    - {fileID: 4300000, guid: 93aa23d3ba9b27740b2dcfb9638f9260, type: 2}
+    - {fileID: 4300000, guid: c1d3a7cdd7915fa48924b772583bf371, type: 2}
+    - {fileID: 4300000, guid: 8a3d65b40553628429d80d841d377ecc, type: 2}
+    - {fileID: 4300000, guid: 1fb9ef18950ee7945b7292d53034b8c6, type: 2}
+    - {fileID: 4300000, guid: 1811bc34a2e7c6f42b2b9371d21d61fa, type: 2}
+    - {fileID: 4300000, guid: 249a1cd939381d94e914f024312f7849, type: 2}
+    - {fileID: 4300000, guid: cd393d47b1afe8840803afb654d0624e, type: 2}
+    hasColliderError: 0
+    numColliderFaces: 88
+    noInputError: 0
+  autoHullPreset: 0
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

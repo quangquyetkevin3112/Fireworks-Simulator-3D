@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: Donut Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 3d0e3cb219ad2cf46a80bf9c40e67475, type: 2}
+  sourceMesh: {fileID: 4300000, guid: c6022510a7cf0ee458e6c6a5f1e18bf2, type: 2}
+  sourceMeshHash:
+    data: aec33d0683cbd92ec194838b4f7fff57878d0d04
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 0
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: e099fdb1b2beb5442b1ff7f7e90f9964, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: aef71815caee7244186e5b31a7fae70c, type: 2}
+    - {fileID: 4300000, guid: a22d860a85ee7bc43ab6d37a469a15a5, type: 2}
+    - {fileID: 4300000, guid: ee743c932def25d4588f8949b8e1469e, type: 2}
+    - {fileID: 4300000, guid: 2b3df31b608dac04a82c2a18783c9781, type: 2}
+    - {fileID: 4300000, guid: 651c10c6414178d44bb614ed15370506, type: 2}
+    - {fileID: 4300000, guid: 3d9d1d0dd9c0cfb4f9494d875e8f04f4, type: 2}
+    - {fileID: 4300000, guid: 5682b8ff3540ced4e8d5c67c478c9700, type: 2}
+    - {fileID: 4300000, guid: 3145fe334d9b69643b73a6005cc51aa1, type: 2}
+    - {fileID: 4300000, guid: 1bcdf0dd442b9ac4f913dd4d3e2540d5, type: 2}
+    - {fileID: 4300000, guid: 4f91d5be9d8b2d746ac2a51c56e185b4, type: 2}
+    - {fileID: 4300000, guid: aafd82ed469b6654cafbc398826bbbbb, type: 2}
+    - {fileID: 4300000, guid: 1f89abf9ed4c96a4dbe4d325f0126f2d, type: 2}
+    - {fileID: 4300000, guid: 04aceccbca8754145a5de72bff74af63, type: 2}
+    - {fileID: 4300000, guid: cae18c6cc21b118499e587c02f3f8e6a, type: 2}
+    - {fileID: 4300000, guid: 6d45bdcde6b8d0f4e877684906678323, type: 2}
+    - {fileID: 4300000, guid: 14b4268c6c55e594db28819acc438c2c, type: 2}
+    - {fileID: 4300000, guid: 2dc19cccf7ec9e444a8c78363a09575a, type: 2}
+    - {fileID: 4300000, guid: a1023e9d38028dc42904159c616ff3d0, type: 2}
+    - {fileID: 4300000, guid: c29258e13f2a7c94c8834af41163d080, type: 2}
+    - {fileID: 4300000, guid: dcfe995f3219c0c4ba21353c08075c8f, type: 2}
+    - {fileID: 4300000, guid: 59c21b388d8072442956ff5a276b8c2d, type: 2}
+    - {fileID: 4300000, guid: 73784595b3327db428019771828f6067, type: 2}
+    - {fileID: 4300000, guid: 19a1700379e39de449ee67ac0ade304e, type: 2}
+    - {fileID: 4300000, guid: 1b71274242d50b94991a0242eb97845e, type: 2}
+    - {fileID: 4300000, guid: 6258465728ea70d46b345eb969b0911f, type: 2}
+    - {fileID: 4300000, guid: 2870a4740ebd93c4197370d2199267e6, type: 2}
+    - {fileID: 4300000, guid: 0ac6d69ce7745da43bc05eebdbffad66, type: 2}
+    - {fileID: 4300000, guid: 371c8bed40c383141abe4b85f3b84bcf, type: 2}
+    - {fileID: 4300000, guid: f5ddb7456ffef514c9ad31ac37cc4b5e, type: 2}
+    - {fileID: 4300000, guid: 470fe7a1b6c1a244cb69dd845eb90420, type: 2}
+    - {fileID: 4300000, guid: 4676b7d3e874ded4b812b945bcbe725c, type: 2}
+    - {fileID: 4300000, guid: 1f8ffce5a2a79a5409dd1e0c1f8c0bb0, type: 2}
+    - {fileID: 4300000, guid: 0b22e4cbe32d710488c4aaa89c5a00c0, type: 2}
+    - {fileID: 4300000, guid: 259fe552b70ed5149b0f95cd9476c049, type: 2}
+    - {fileID: 4300000, guid: 5450cacb8870d084e9c4fcaac9556dae, type: 2}
+    hasColliderError: 0
+    numColliderFaces: 90
+    noInputError: 0
+  - name: Hull 2
+    isVisible: 1
+    type: 1
+    colour: {r: 1, g: 0, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 2734
+    - 2875
+    - 2874
+    - 2735
+    cachedTriangleVertices:
+    - {x: -2.2503052, y: -0.00397404, z: 2.9970531}
+    - {x: -2.2503052, y: 0.20023787, z: 2.9970531}
+    - {x: -3.653152, y: -0.00397404, z: 2.9970531}
+    - {x: -2.2503052, y: 0.20023787, z: 2.9970531}
+    - {x: -3.653152, y: -0.00397404, z: 2.00263}
+    - {x: -3.653152, y: -0.00397404, z: 2.9970531}
+    - {x: -2.2503052, y: 0.20023787, z: 2.9970531}
+    - {x: -2.2503052, y: 0.20023787, z: 2.00263}
+    - {x: -3.653152, y: -0.00397404, z: 2.00263}
+    - {x: -2.2503052, y: 0.20023787, z: 2.00263}
+    - {x: -2.2503052, y: -0.00397404, z: 2.00263}
+    - {x: -3.653152, y: -0.00397404, z: 2.00263}
+    collisionMesh: {fileID: 4300000, guid: cfeb40648fba38c49b7ca8df98cd5f51, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 8
+    noInputError: 0
+  autoHullPreset: 0
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

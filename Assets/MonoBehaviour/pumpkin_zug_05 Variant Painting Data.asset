@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: pumpkin_zug_05 Variant Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: fc18a5a05c56cf54aa72113bb0a75e68, type: 2}
+  sourceMesh: {fileID: 4300000, guid: d018cf39173c3ca468414df6b58cc7e5, type: 2}
+  sourceMeshHash:
+    data: 2501713fd0df008ccec38954dff5ed43ac9d0116
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 1
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: d01808c4027e5fa4e85164d28968e21d, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: 5b7d7ab717bc0564ea4a35e3364e760a, type: 2}
+    - {fileID: 4300000, guid: 5710a5f5d67c857418c6266ffd8122da, type: 2}
+    - {fileID: 4300000, guid: 5fe282c78b5d61241b63a1575bd1c2a5, type: 2}
+    - {fileID: 4300000, guid: 5faf7097a7ccd604681eaf7bfbdbb558, type: 2}
+    - {fileID: 4300000, guid: f5c42f14e0dd47c44b3fe77fb2456774, type: 2}
+    - {fileID: 4300000, guid: f52a0bf0a75fd6743ab86e22c76afb06, type: 2}
+    - {fileID: 4300000, guid: fe27a9577d1a0674daa3f776b4356291, type: 2}
+    - {fileID: 4300000, guid: 41a9b5fba0701174caf42f328fcea145, type: 2}
+    - {fileID: 4300000, guid: b2bd3a1e2ea6fc541b4d06a22a494757, type: 2}
+    - {fileID: 4300000, guid: 171e4e85c44a1d84d8787f78a2bffcaf, type: 2}
+    - {fileID: 4300000, guid: b0de89dd35df5b74a9179d849fa46d71, type: 2}
+    - {fileID: 4300000, guid: cdba9ab553af35a43b77ee2bd33aac7c, type: 2}
+    - {fileID: 4300000, guid: 1fd4a3b8d39abc348b044ccda6226c73, type: 2}
+    - {fileID: 4300000, guid: 49f7c6f2d3e7a3e48950fe84c669db2b, type: 2}
+    - {fileID: 4300000, guid: d85d0f8c3eaef6b4db18ddac34b3f693, type: 2}
+    - {fileID: 4300000, guid: 83f66daf69c287942bbbfdf14b287bbc, type: 2}
+    - {fileID: 4300000, guid: 56fe8a4234b82904ba10472792a90f1f, type: 2}
+    - {fileID: 4300000, guid: cef0f53087836df44a63e1daa0698ec4, type: 2}
+    - {fileID: 4300000, guid: a75b3f0ee44434d45baa80e59ae84769, type: 2}
+    - {fileID: 4300000, guid: 8d6b92f6684c9c741962cbbc64cfd1d3, type: 2}
+    - {fileID: 4300000, guid: 0fcde8fed1fb48047bf65af56d6445e9, type: 2}
+    - {fileID: 4300000, guid: ca392bb9b1b40c44eb1ec56ee4b81c7c, type: 2}
+    - {fileID: 4300000, guid: 167e053edbad5064cb46f13a7d591801, type: 2}
+    - {fileID: 4300000, guid: ca2accf07486cf4468cdf81e562710e0, type: 2}
+    - {fileID: 4300000, guid: afb21d99c571b3b4d96e42db17d2d91d, type: 2}
+    - {fileID: 4300000, guid: d72c7b6a469c92f438382eb8c4ccacde, type: 2}
+    - {fileID: 4300000, guid: 456608772ba18414591ea66cb79dd0d3, type: 2}
+    - {fileID: 4300000, guid: 9825414a504b9c040910dbb9d6ea8f4a, type: 2}
+    - {fileID: 4300000, guid: 36b34aa6ee59e0445a3038f12416850d, type: 2}
+    - {fileID: 4300000, guid: e9f7a1e9918acb842a98bcc00fb9aac4, type: 2}
+    - {fileID: 4300000, guid: ab6212cada8080b4fa677a7fd9906b52, type: 2}
+    hasColliderError: 0
+    numColliderFaces: 188
+    noInputError: 0
+  autoHullPreset: 0
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

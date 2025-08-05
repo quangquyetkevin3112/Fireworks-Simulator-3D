@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: Prop_doorway_med Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 52c8cce80cfba4743a8c3ba3c2145cb7, type: 2}
+  sourceMesh: {fileID: 4300000, guid: 73e6dbe517833574390ddc2f10cf005d, type: 2}
+  sourceMeshHash:
+    data: 3a815c4f6cb4ed0f7009bae064c2a54aed6b686c
+  activeHull: 2
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 0
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 5
+    - 4
+    - 17
+    - 22
+    - 23
+    - 16
+    cachedTriangleVertices:
+    - {x: 0.4709677, y: 2.0709677, z: 0.09419353}
+    - {x: 0.4709677, y: 0.0012903153, z: -0.49419352}
+    - {x: 0.4709677, y: 0.0012903153, z: 0.09419353}
+    - {x: 0.4709677, y: 2.0709677, z: 0.09419353}
+    - {x: 0.4709677, y: 2.0709677, z: -0.49419352}
+    - {x: 0.4709677, y: 0.0012903153, z: -0.49419352}
+    - {x: 0.476129, y: 0.0012903153, z: 0.099354826}
+    - {x: 0.5148387, y: 2.1148386, z: 0.099354826}
+    - {x: 0.476129, y: 2.076129, z: 0.099354826}
+    - {x: 0.4709677, y: 0.0012903153, z: 0.09419353}
+    - {x: 0.476129, y: 0.0012903153, z: 0.099354826}
+    - {x: 0.476129, y: 2.076129, z: 0.099354826}
+    - {x: 0.4709677, y: 0.0012903153, z: 0.09419353}
+    - {x: 0.476129, y: 2.076129, z: 0.099354826}
+    - {x: 0.4709677, y: 2.0709677, z: 0.09419353}
+    - {x: 0.476129, y: 0.0012903153, z: 0.099354826}
+    - {x: 0.5148387, y: 0.0012903153, z: 0.099354826}
+    - {x: 0.5148387, y: 2.1148386, z: 0.099354826}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  - name: Hull 2
+    isVisible: 1
+    type: 0
+    colour: {r: 1, g: 0, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 46
+    - 47
+    - 21
+    - 20
+    - 33
+    - 32
+    cachedTriangleVertices:
+    - {x: -0.47096774, y: 0.0012903153, z: 0.09419353}
+    - {x: -0.47096774, y: 0.0012903153, z: -0.49419352}
+    - {x: -0.47096774, y: 2.0709677, z: -0.49419352}
+    - {x: -0.47096774, y: 0.0012903153, z: 0.09419353}
+    - {x: -0.47096774, y: 2.0709677, z: -0.49419352}
+    - {x: -0.47096774, y: 2.0709677, z: 0.09419353}
+    - {x: -0.47096774, y: 2.0709677, z: 0.09419353}
+    - {x: -0.47612903, y: 0.0012903153, z: 0.099354826}
+    - {x: -0.47096774, y: 0.0012903153, z: 0.09419353}
+    - {x: -0.47096774, y: 2.0709677, z: 0.09419353}
+    - {x: -0.47612903, y: 2.076129, z: 0.099354826}
+    - {x: -0.47612903, y: 0.0012903153, z: 0.099354826}
+    - {x: -0.47612903, y: 2.076129, z: 0.099354826}
+    - {x: -0.5148387, y: 0.0012903153, z: 0.099354826}
+    - {x: -0.47612903, y: 0.0012903153, z: 0.099354826}
+    - {x: -0.47612903, y: 2.076129, z: 0.099354826}
+    - {x: -0.5148387, y: 2.1148386, z: 0.099354826}
+    - {x: -0.5148387, y: 0.0012903153, z: 0.099354826}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  - name: Hull 3
+    isVisible: 1
+    type: 0
+    colour: {r: 1, g: 1, b: 0, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 0
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces:
+    - 7
+    - 6
+    - 25
+    - 24
+    - 19
+    - 18
+    - 31
+    cachedTriangleVertices:
+    - {x: -0.47096774, y: 2.0709677, z: 0.09419353}
+    - {x: 0.4709677, y: 2.0709677, z: -0.49419352}
+    - {x: 0.4709677, y: 2.0709677, z: 0.09419353}
+    - {x: -0.47096774, y: 2.0709677, z: 0.09419353}
+    - {x: -0.47096774, y: 2.0709677, z: -0.49419352}
+    - {x: 0.4709677, y: 2.0709677, z: -0.49419352}
+    - {x: 0.4709677, y: 2.0709677, z: 0.09419353}
+    - {x: -0.47612903, y: 2.076129, z: 0.099354826}
+    - {x: -0.47096774, y: 2.0709677, z: 0.09419353}
+    - {x: 0.4709677, y: 2.0709677, z: 0.09419353}
+    - {x: 0.476129, y: 2.076129, z: 0.099354826}
+    - {x: -0.47612903, y: 2.076129, z: 0.099354826}
+    - {x: 0.476129, y: 2.076129, z: 0.099354826}
+    - {x: -0.5148387, y: 2.1148386, z: 0.099354826}
+    - {x: -0.47612903, y: 2.076129, z: 0.099354826}
+    - {x: 0.476129, y: 2.076129, z: 0.099354826}
+    - {x: 0.5148387, y: 2.1148386, z: 0.099354826}
+    - {x: -0.5148387, y: 2.1148386, z: 0.099354826}
+    - {x: 0.5148387, y: 2.1148386, z: 0.099354826}
+    - {x: -0.52, y: 2.12, z: 0.09419353}
+    - {x: -0.5148387, y: 2.1148386, z: 0.099354826}
+    collisionMesh: {fileID: 0}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes: []
+    hasColliderError: 0
+    numColliderFaces: 0
+    noInputError: 0
+  autoHullPreset: 1
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1649777670765088
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4262168729024084}
+  - component: {fileID: 114221140451557302}
+  m_Layer: 0
+  m_Name: Neons
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1755983967937978
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4526665534036602}
+  - component: {fileID: 114848017800330437}
+  m_Layer: 0
+  m_Name: Neon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4262168729024084
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1649777670765088}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4526665534036602}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114221140451557302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1649777670765088}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d71ce9c0917f81d5f842288f9061765, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  index: -1
+  neons:
+  - {fileID: 2100000, guid: cdf8695acf2117344a74c0798fe3678f, type: 2}
+  - {fileID: 2100000, guid: bee5dd40329952d4d88e5776c8edc385, type: 2}
+  - {fileID: 2100000, guid: b9bdf6fa9f5c2954aadedecf4152411e, type: 2}
+  - {fileID: 2100000, guid: de30275160c262d41a059461888b955a, type: 2}
+  - {fileID: 2100000, guid: 6f00a95c5db1b9f41b12d3affdc7d99a, type: 2}
+  - {fileID: 2100000, guid: 1a3907daaef0fd04d8de97bb7d1ce2e5, type: 2}
+  - {fileID: 2100000, guid: 2c0b252efdf5e304b99a48f172ac615a, type: 2}
+  neon_Null: {fileID: 2100000, guid: b9bdf6fa9f5c2954aadedecf4152411e, type: 2}
+--- !u!4 &4526665534036602
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1755983967937978}
+  m_LocalRotation: {x: -0.7071068, y: 2.8314417E-08, z: 1.4901142E-08, w: -0.70710677}
+  m_LocalPosition: {x: 0, y: -0.5, z: 0}
+  m_LocalScale: {x: 1.7837447, y: 4.8205123, z: 0.9199569}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4262168729024084}
+  m_LocalEulerAnglesHint: {x: 90.00001, y: 1.0868571E-06, z: 3.5016908E-06}
+--- !u!114 &114848017800330437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1755983967937978}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c992bcb269b1b9d1f464c4052dd17d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:

@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2102821495, guid: d5f383865e5e4b8f14876c4b2b6ac33f, type: 3}
+  m_Name: Cup_1_2 Painting Data
+  m_EditorClassIdentifier:
+  hullData: {fileID: 11400000, guid: 721a23986a9ec2e4eb3dd03f5333e903, type: 2}
+  sourceMesh: {fileID: 4300000, guid: be45d260935074f43973eec1a63aae7d, type: 2}
+  sourceMeshHash:
+    data: 544c52fb54bf651539ebf71762683220e3691bb9
+  activeHull: 0
+  faceThickness: 0.1
+  hulls:
+  - name: Hull 1
+    isVisible: 1
+    type: 5
+    colour: {r: 0, g: 1, b: 1, a: 0.7}
+    material: {fileID: 0}
+    enableInflation: 1
+    inflationAmount: 0.01
+    boxFitMethod: 1
+    maxPlanes: 255
+    isTrigger: 0
+    isChildCollider: 0
+    selectedFaces: []
+    cachedTriangleVertices: []
+    collisionMesh: {fileID: 4300000, guid: 2d4aeeb86f1d52c44af0dffdabf1b6b6, type: 2}
+    faceCollisionMesh: {fileID: 0}
+    faceBoxCenter: {x: 0, y: 0, z: 0}
+    faceBoxSize: {x: 0, y: 0, z: 0}
+    faceAsBoxRotation: {x: 0, y: 0, z: 0, w: 0}
+    autoMeshes:
+    - {fileID: 4300000, guid: b10b147897ed60445a0774c29ab7f6df, type: 2}
+    - {fileID: 4300000, guid: 932b7f0eff690e149bdb9660f06b12af, type: 2}
+    - {fileID: 4300000, guid: 11c2efde53af98a4880b3aaa9f589f4e, type: 2}
+    - {fileID: 4300000, guid: 7dc838e59ba44c54e96941eb9e333504, type: 2}
+    - {fileID: 4300000, guid: bb90a95ad96665b4d858fdf70c3c14c8, type: 2}
+    - {fileID: 4300000, guid: 9ebe02e7339073040b981c458d37fec9, type: 2}
+    - {fileID: 4300000, guid: 74b379433866b2a45bede8fd347068bc, type: 2}
+    - {fileID: 4300000, guid: 2fe100f5fe006a246b818d8fa479fb03, type: 2}
+    - {fileID: 4300000, guid: fedb2a60ffe642e4487587a30d361bf6, type: 2}
+    - {fileID: 4300000, guid: a45504d4b49c1634e9f68b47538548b8, type: 2}
+    - {fileID: 4300000, guid: f0a0ee0ab967b14488476dcd148e916a, type: 2}
+    - {fileID: 4300000, guid: d73557b5423661647b45aa9bf5cfb470, type: 2}
+    - {fileID: 4300000, guid: ee4bff0573fe57b4d88244efdfd1d046, type: 2}
+    - {fileID: 4300000, guid: 559126fef15e7874cbdb42f8c9ba5c07, type: 2}
+    - {fileID: 4300000, guid: 8486b39595a40394987d952388320aad, type: 2}
+    - {fileID: 4300000, guid: 02b7e4689c7ab514db1171d03b5a5541, type: 2}
+    - {fileID: 4300000, guid: 3cdbead4ab016084a98424268e916885, type: 2}
+    - {fileID: 4300000, guid: 7910b2cb0997bdc4c8ebb412d63bebb0, type: 2}
+    hasColliderError: 1
+    numColliderFaces: 308
+    noInputError: 0
+  autoHullPreset: 1
+  vhacdParams:
+    concavity: 0.001
+    alpha: 0.05
+    beta: 0.05
+    minVolumePerCH: 0.0001
+    resolution: 100000
+    maxNumVerticesPerCH: 64
+    planeDownsampling: 4
+    convexhullDownsampling: 4
+    pca: 0
+    mode: 0
+    convexhullApproximation: 1
+    oclAcceleration: 0
+    maxConvexHulls: 1024
+    projectHullVertices: 1
+  hasLastVhacdTimings: 0
+  lastVhacdPreset: 1
+  lastVhacdDurationSecs: 0
+  suppressMeshModificationWarning: 0

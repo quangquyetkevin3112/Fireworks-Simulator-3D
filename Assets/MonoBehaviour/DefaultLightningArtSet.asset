@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b666c29f57c79e56dbee944d85fcad8b, type: 3}
+  m_Name: DefaultLightningArtSet
+  m_EditorClassIdentifier:
+  lightingStyleItems:
+  - {fileID: 11400000, guid: 84ea73a5519c1404ab23863628dbac74, type: 2}
+  - {fileID: 11400000, guid: 75f5e9292134c294ebd5d76e362b2d8d, type: 2}
+  - {fileID: 11400000, guid: 8c46dff7c3280b54989d087dd3e19f8d, type: 2}
+  - {fileID: 11400000, guid: eebc2e66a29121d4ab71bb61312b6c2a, type: 2}
